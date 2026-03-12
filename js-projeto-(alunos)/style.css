@@ -13,22 +13,22 @@
   font-size: 62.5%;
 
   --bg-color: #000000;
-  --second-bg-color: #C94C16;
+  --second-bg-color: #3c00ff;
   --text-color: #ffffff;
-  --second-text-color: #FF4D00;
-  --card-bg-color: hsla(18, 80%, 44%, 0.5);
+  --second-text-color: #3c00ff;
+  --card-bg-color: hsla(259, 80%, 44%, 0.362);
 
   --first-font: 'Lato', sans-serif;
   --second-font: 'Inter', sans-serif;
 
   --highlight-color: rgba(255, 255, 255, 0.2);
-  --switch-bg-url: url("https://valor.globo.com/mundo/noticia/2025/12/20/documentos-do-caso-epstein-desaparecem-do-site-do-governo-dos-eua.ghtml");
+  --switch-bg-url: url("./img/moon.svg");
   
   --stroke-color: rgba(255, 255, 255, 0.5);
   --surface-color: rgba(255, 255, 255, 0.1);
   --surface-color-hover: rgba(3, 0, 0, 0.308);
   
-  --bg-image-home: url("./img/bg-home-dark-3.jpg");
+  --bg-image-home: url("./img/imagem-de-fundo-preta.png");
   --position-bg-home: 15rem -7rem;
   --logo-github: url("./img/logo-github-white.svg");
   --logo-github-hover: url("./img/logo-github-orange.svg");
@@ -37,20 +37,21 @@
   
   --button-text-color-hover: #FFFFFF;
 
-  --bg-contact: url("./img/bg-contact-dark.png");
+  --bg-contact: url("./img/imagem-de-fundo-preta.png");
   --border-form: none;
   --bg-form: rgba(24, 24, 24, 0.726);
 
   --color-social-media: #FFFFFF;
+  
 }
 
 .light {
   --bg-color: #ffffff;
-  --second-bg-color: #C94C16;
+  --second-bg-color: #3c00ff;
   
   --text-color: #000000;
-  --second-text-color: #FF4D00;
-  --card-bg-color: hsla(18, 80%, 44%, 1);
+  --second-text-color: #3c00ff;
+  --card-bg-color: rgb(82, 22, 202);
 
   --highlight-color: rgba(0, 0, 0, 0.25);
   --switch-bg-url: url("./img/sun.svg");
@@ -68,11 +69,11 @@
 
   --button-text-color-hover: #000000;
 
-  --bg-contact: url("./img/bg-contact-white.png");
-  --border-form: 2px solid hsla(18, 80%, 44%, 1);
+  --bg-contact: url("./img/nova-tela-de-fundo.png");
+  --border-form: 2px solid hsl(260, 80%, 44%);
   --bg-form: rgba(255, 255, 255, 0.726);
 
-  --color-social-media: #C94C16;
+  --color-social-media: #3c00ff;
 }
 
 body {
@@ -442,7 +443,7 @@ img.balls {
 }
 
 .line {
-  border: 2px #FF4D00 solid;
+  border: 2px #3c00ff solid;
   width: 17rem;
   margin-bottom: 1rem;
 }
@@ -498,7 +499,7 @@ img.balls {
 
 .card:hover {
   cursor: pointer;
-  background-color: #FF4D00;
+  background-color: #3c00ff;
   transform: translateY(-10px);
 }
 
